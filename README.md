@@ -176,7 +176,7 @@ I'm always open to connecting with professionals, recruiters, analysts and organ
 
 📧 **Email:** [akshay.professionalatwork@gmail.com](mailto:akshay.professionalatwork@gmail.com)
 
-💼 **LinkedIn:** [linkedin.com/in/akshaymalik](https://linkedin.com/in/akshaymalik)
+💼 **LinkedIn:** https://www.linkedin.com/in/akshay-malik-476b5736b](https://linkedin.com/in/akshay-malik-476b5736b)
 
 💻 **GitHub:** [github.com/Aksmalik](https://github.com/Aksmalik)
 
